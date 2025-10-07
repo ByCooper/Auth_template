@@ -1,0 +1,6 @@
+/.idea/
+/auth/.mvn/
+/auth/.gitattributes
+/auth/.gitignore
+/auth/mvnw
+/auth/mvnw.cmd
